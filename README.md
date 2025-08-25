@@ -118,14 +118,11 @@ This project is licensed under the MIT License. See the LICENSE file for details
 
 ---
 
-## Authors
+## Author
 
-- **Ruslan Magana Vsevolodovna**  
-  Researcher and Developer  
+This project is maintained by **Anirban Halder**.
 
-- [GitHub Profile](https://github.com/ruslanmv)
+- [GitHub Profile](https://github.com/Coder-Rohan24)
 
-- [HomePage](https://ruslanmv.com/)
-
-For further questions or feedback, feel free to open an issue or contact us directly!
+For further questions or feedback, feel free to open an issue or contact me directly!
 
